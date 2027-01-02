@@ -1,6 +1,6 @@
-# Hi — I'm bayupradana75 👋
+# Hi — I'm Marco Kovac 👋
 
-Programmer with a soft spot for developer tools and clean APIs. Based in Makassar.
+Programmer with a soft spot for developer tools and clean APIs. Based in Makassar, Indonesia.
 
 <table>
   <tr>
@@ -12,9 +12,9 @@ Programmer with a soft spot for developer tools and clean APIs. Based in Makassa
         <li>🤔 Thinking about design systems and tiny UI details</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Java-2dd4bf?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-2dd4bf?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/JUnit-2dd4bf?style=for-the-badge&logoColor=white" alt="JUnit" />
+        <img src="https://img.shields.io/badge/Java-e06f7e?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Vert.x-e06f7e?style=for-the-badge&logoColor=white" alt="Vert.x" />
+        <img src="https://img.shields.io/badge/Netty-e06f7e?style=for-the-badge&logoColor=white" alt="Netty" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -26,15 +26,15 @@ Programmer with a soft spot for developer tools and clean APIs. Based in Makassa
 
 **Currently**
 
-- 🔧 simplifying a config file
-- 🧮 double-checking an off-by-one
-- 🎮 one round, then back to code
+- 🍜 hunting for the best noodles nearby
+- 🧱 building the boring foundation first
+- 🌙 shipping just before midnight
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/bayupradana75?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/bayupradana75"><img src="https://img.shields.io/badge/GitHub-@bayupradana75-2dd4bf?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/bayupradana75"><img src="https://img.shields.io/badge/GitHub-@bayupradana75-e06f7e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If a repo here helped, a star is enough of a thank you.</sub>
+<sub>Good to have you here — issues and pull requests are always welcome.</sub>
